@@ -20,7 +20,7 @@
   "scripts": {
     "build:debug": "webpack --config webpack.config.mjs --mode development",
     "build:release": "webpack --config webpack.config.mjs --mode production",
-    "postinstall": "npm run build:release"
+    "prepare": "npm run build:release"
   },
   "keywords": [
     "web"
